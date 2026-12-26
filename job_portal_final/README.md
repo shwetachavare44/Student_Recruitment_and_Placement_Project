@@ -1,6 +1,4 @@
-# Job Portal — Placement Management System (Final full-stack edition)
-
-A complete local placement CRM project for a classroom/manager demonstration, based on the previous fourth-meeting frontend. No React, Node.js, Express or external frontend framework is used.
+# Job Portal — Student recruitment and Placement Management System :
 
 **Frontend:** HTML, CSS, vanilla JavaScript  
 **Backend:** Python Flask (REST APIs, server-side validation and session authentication)  
