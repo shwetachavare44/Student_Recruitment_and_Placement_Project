@@ -1,0 +1,13 @@
+test_01_complete_workflow (__main__.Workflows.test_01_complete_workflow) ... ok
+test_02_eligibility_and_scope (__main__.Workflows.test_02_eligibility_and_scope) ... ok
+test_03_validation (__main__.Workflows.test_03_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.276s
+
+OK
+
+Verified workflow: registration -> Approved -> placement Approved -> Applied -> Under Review -> Shortlisted -> interview Attended -> Selected
+Database output: [{'registration': 'REG-001', 'approval': 'Approved', 'placement': 'Approved'}] [{'status': 'Selected'}] [{'round': 'Technical Interview', 'attendance': 'Attended'}]
+Verified company-specific access, inactive company, job publication, missing skills/grade, protected resumes.
+Verified invalid profiles and role restrictions.
